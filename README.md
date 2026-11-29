@@ -11,6 +11,7 @@
 - [ChatGPT Official App](https://chat.openai.com)
 - [OpenAI API Documentation](https://beta.openai.com/docs)
 - [chatGPT launch blog](https://openai.com/blog/chatgpt/)
+- [tokenizer-cost-benchmark - 10,000-prompt measurement of the "chars / 4" token estimate error, with dataset and CLI](https://github.com/enquannacc/tokenizer-cost-benchmark)
 
 #### ChatGPT Community / Discussion
 - [OpenAI Discord Channel](https://discord.com/invite/openai)
