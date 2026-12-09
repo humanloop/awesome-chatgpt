@@ -31,7 +31,7 @@
 - [ChassistantGPT - embeds ChatGPT as a hands-free voice assistant in the background](https://github.com/idosal/assistant-chat-gpt)
 - [WebChatGPT - augment your prompts to ChatGPT with web search results](https://github.com/qunash/chatgpt-advanced/)
 - [Talk to ChatGPT (voice interface)](https://github.com/C-Nedelcu/talk-to-chatgpt)
-- [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) - 1-click AI career-portal autofill Chrome extension paired with an open-source MCP server ([GitHub](https://github.com/Tivrin/tivrin-mcp-server)) for searching 600,000+ live verified jobs inside ChatGPT and Claude.
+- [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) - 1-click AI career-portal autofill Chrome extension paired with an open-source MCP server ([GitHub](https://github.com/Tivrin/tivrin-mcp-server)) for searching 500,000+ live verified jobs across 28 global markets inside ChatGPT and Claude.
 
 
 ### Access ChatGPT from other platforms
