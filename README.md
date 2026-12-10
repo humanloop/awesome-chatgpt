@@ -64,6 +64,8 @@
 - [GPT3 Blog Post Generator](https://github.com/simplysabir/AI-Writing-Assistant)
 - [GitBrain: Native git client for Mac powered by OpenAI API - provides suggestions for git operations](https://gitbrain.dev)
   
+- [BloatStrip](https://github.com/BloatStrip/bloatstrip) - Offline Windows desktop compiler that strips multi-gigabyte ChatGPT, Claude, and Gemini JSON exports into clean Markdown for Obsidian/Notion/local RAG (8.42 GB in 1.82s at ~64 MB RSS, zero outbound sockets).
+
 ### CLI tools
 - [Voice-based chatGPT](https://github.com/platelminto/chatgpt-conversation)
 - [Explain your runtime errors with ChatGPT](https://github.com/shobrook/stackexplain)
