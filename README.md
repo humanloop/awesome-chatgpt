@@ -31,6 +31,7 @@
 - [ChassistantGPT - embeds ChatGPT as a hands-free voice assistant in the background](https://github.com/idosal/assistant-chat-gpt)
 - [WebChatGPT - augment your prompts to ChatGPT with web search results](https://github.com/qunash/chatgpt-advanced/)
 - [Talk to ChatGPT (voice interface)](https://github.com/C-Nedelcu/talk-to-chatgpt)
+- [Carry - automatically back up ChatGPT, Claude, Gemini, and Grok chats as Markdown to a local folder or Obsidian vault](https://carry.md) ([MIT export CLI](https://github.com/nnnkit/carry-ai-chat-exporter))
 
 
 ### Access ChatGPT from other platforms
