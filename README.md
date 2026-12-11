@@ -63,7 +63,7 @@
 - [ChatARKit: Using ChatGPT to Create AR Experiences with Natural Language](https://github.com/trzy/ChatARKit)
 - [GPT3 Blog Post Generator](https://github.com/simplysabir/AI-Writing-Assistant)
 - [GitBrain: Native git client for Mac powered by OpenAI API - provides suggestions for git operations](https://gitbrain.dev)
-  - [AI Code Detector: Web tool that checks code files for ChatGPT/other LLM generation signals, with per-file scores and highlighted snippets](https://ai-code-detector.com/for-teachers)
+- [AI Code Detector: Web tool that checks code files for ChatGPT/other LLM generation signals, with per-file scores and highlighted snippets](https://ai-code-detector.com/for-teachers)
 
 ### CLI tools
 - [Voice-based chatGPT](https://github.com/platelminto/chatgpt-conversation)
