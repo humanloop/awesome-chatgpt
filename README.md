@@ -31,6 +31,7 @@
 - [ChassistantGPT - embeds ChatGPT as a hands-free voice assistant in the background](https://github.com/idosal/assistant-chat-gpt)
 - [WebChatGPT - augment your prompts to ChatGPT with web search results](https://github.com/qunash/chatgpt-advanced/)
 - [Talk to ChatGPT (voice interface)](https://github.com/C-Nedelcu/talk-to-chatgpt)
+- [LocalVault AI Exporter — 100% local Chrome extension exporting ChatGPT, Claude & Gemini to Obsidian Markdown, Vault ZIP & clean PDF with zero cloud uploads](https://github.com/yatagarasu-lab/localvault-ai-exporter) ([Chrome Web Store](https://chromewebstore.google.com/detail/lcncebpknchljefaogbklgihpeojnpbg))
 
 
 ### Access ChatGPT from other platforms
