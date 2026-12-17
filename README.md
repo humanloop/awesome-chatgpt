@@ -85,6 +85,7 @@
 
 ### Example prompts
 - [Awesome ChatGPT prompts](https://github.com/f/awesome-chatgpt-prompts)
+- [Sora Toolbox](https://sora-toolbox.net/prompts/) - Free, no-signup library of 1,018 general prompts and 2,000 editable ecommerce photography and 15-second video storyboard templates in six languages.
 ... just follow [@goodside](https://twitter.com/goodside)
 
 
