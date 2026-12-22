@@ -17,6 +17,7 @@
 
 
 ### API tools
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web app for converting screenshots, invoices, and scanned PDFs into structured Excel (`.xlsx`) and CSV tables.
 - [Unofficial API in Python](https://github.com/acheong08/ChatGPT)
 - [TLS-based API (Python)](https://github.com/rawandahmad698/PyChatGPT)
 - [Unofficial API in JS/TS](https://github.com/transitive-bullshit/chatgpt-api)
