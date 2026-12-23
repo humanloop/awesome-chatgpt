@@ -63,6 +63,7 @@
 - [ChatARKit: Using ChatGPT to Create AR Experiences with Natural Language](https://github.com/trzy/ChatARKit)
 - [GPT3 Blog Post Generator](https://github.com/simplysabir/AI-Writing-Assistant)
 - [GitBrain: Native git client for Mac powered by OpenAI API - provides suggestions for git operations](https://gitbrain.dev)
+- [Seb AI](https://sebaioffical.lovable.app) - AI provider by Seb AI Inc with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1 models with tools and reasoning, trained by Seb AI Inc.
   
 ### CLI tools
 - [Voice-based chatGPT](https://github.com/platelminto/chatgpt-conversation)
