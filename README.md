@@ -64,6 +64,8 @@
 - [GPT3 Blog Post Generator](https://github.com/simplysabir/AI-Writing-Assistant)
 - [GitBrain: Native git client for Mac powered by OpenAI API - provides suggestions for git operations](https://gitbrain.dev)
   
+- [Seb AI: Free AI chat assistant by Seb AI Inc, no sign-up needed to try, with free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1 (free plan 12 messages/day), tools and reasoning supported - "Pushing the AI frontier"](https://sebaioffical.lovable.app)
+
 ### CLI tools
 - [Voice-based chatGPT](https://github.com/platelminto/chatgpt-conversation)
 - [Explain your runtime errors with ChatGPT](https://github.com/shobrook/stackexplain)
