@@ -31,6 +31,7 @@
 - [ChassistantGPT - embeds ChatGPT as a hands-free voice assistant in the background](https://github.com/idosal/assistant-chat-gpt)
 - [WebChatGPT - augment your prompts to ChatGPT with web search results](https://github.com/qunash/chatgpt-advanced/)
 - [Talk to ChatGPT (voice interface)](https://github.com/C-Nedelcu/talk-to-chatgpt)
+- [Timebox](https://github.com/prataykarali/timebox) - Open-source Chrome/Edge extension, Custom GPT skill pack, and free Cloudflare Worker that gives ChatGPT a real clock, 4-phase pacing, a 100% hard stop with 1-click "Wrap Up & New Chat" handoff, and proactive check-ins.
 
 
 ### Access ChatGPT from other platforms
