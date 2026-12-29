@@ -65,6 +65,7 @@
 - [GitBrain: Native git client for Mac powered by OpenAI API - provides suggestions for git operations](https://gitbrain.dev)
   
 ### CLI tools
+- [Shuka Price: check ChatGPT Plus / Claude Pro / Gemini subscription prices via MCP or CLI](https://github.com/xwdeshenghuo/shuka-price)
 - [Voice-based chatGPT](https://github.com/platelminto/chatgpt-conversation)
 - [Explain your runtime errors with ChatGPT](https://github.com/shobrook/stackexplain)
 - [GPT3 WordPress post generator](https://github.com/nicolaballotta/gtp3-wordpress-post-generator)
