@@ -22,6 +22,7 @@
 - [Unofficial API in JS/TS](https://github.com/transitive-bullshit/chatgpt-api)
 - [Unofficial API in Dart](https://github.com/MisterJimson/chatgpt_api_dart)
 - [ChatGPT (GPT-3.5-turbo) API Client in Golang](https://github.com/AlmazDelDiablo/gpt3-5-turbo-go)
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI-compatible (`/v1`) and Anthropic (`/v1/messages`) API gateway to 306+ models, remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`), CLI, and zero-dependency SDKs (TS, Python, Go, PHP)
 
 ### Chrome Extensions
 - [Chrome extension to access ChatGPT as a popup on any page](https://github.com/kazuki-sf/ChatGPT_Extension)
