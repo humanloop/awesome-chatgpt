@@ -59,6 +59,7 @@
 - [shareGPT - permenent links to your conversations](https://github.com/domeccleston/sharegpt)
 
 ### Applications
+- [Verpeak: AI search visibility (GEO) tracker and free 42-bot crawler diagnostics for ChatGPT Search (`OAI-SearchBot`), Perplexity, and Claude](https://verpeak.com)
 - [Adrenaline: Debugger that fixes errors and explains them with GPT-3](https://github.com/shobrook/adrenaline/)
 - [ChatARKit: Using ChatGPT to Create AR Experiences with Natural Language](https://github.com/trzy/ChatARKit)
 - [GPT3 Blog Post Generator](https://github.com/simplysabir/AI-Writing-Assistant)
